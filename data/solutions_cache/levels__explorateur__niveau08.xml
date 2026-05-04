@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<level>
+  <map>
+    <line><cell value="-1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value="-1" /></line>
+    <line><cell value="-1" /><cell value= "1" /><cell value= "3" /><cell value= "1" /><cell value="-1" /></line>
+    <line><cell value= "1" /><cell value= "1" /><cell value= "0" /><cell value= "1" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "0" /><cell value= "0" /><cell value= "0" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "1" /><cell value= "0" /><cell value= "1" /><cell value= "1" /></line>
+    <line><cell value="-1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value="-1" /></line>
+  </map>
+  <blockLimits>
+    <blockLimit blockType="Forward" limit="-1" />
+    <blockLimit blockType="TurnLeft" limit="-1" />
+    <blockLimit blockType="TurnRight" limit="-1" />
+    <blockLimit blockType="Activate" limit="-1" />
+    <blockLimit blockType="TurnBack" limit="-1" />
+  </blockLimits>
+  <console posY="3" posX="1" direction="0">
+    <slot slotId="0" />
+  </console>
+  <console posY="3" posX="3" direction="0">
+    <slot slotId="1" />
+  </console>
+  <console posY="4" posX="2" direction="1">
+    <slot slotId="2" />
+  </console>
+  <coin posY="1" posX="2" />
+  <door posY="4" posX="2" slotId="0" direction="0" state="0" />
+  <door posY="4" posX="2" slotId="1" direction="0" state="0" />
+  <door posY="2" posX="2" slotId="2" direction="0" state="0" />
+  <robot inputLine="Erty" posY="3" posX="2" direction="0" />
+  <script outputLine="Erty" editMode="0" />
+  <score twoStars="7882" threeStars="8882"/>
+</level>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<level>
+  <map>
+    <line><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "3" /><cell value= "1" /><cell value= "2" /><cell value= "1" /></line>
+	<line><cell value= "1" /><cell value= "0" /><cell value= "1" /><cell value= "0" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "0" /><cell value= "1" /><cell value= "0" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "2" /><cell value= "1" /><cell value= "3" /><cell value= "1" /></line>
+    <line><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /><cell value= "1" /></line>
+  </map>
+  <dialogs>
+	<dialog text="[fr]Rappelle toi, tu peux voir le nom d'un robot en le sélectionnant.[/fr][en]Remember, you can see a robot's name by selecting it.[/en]" />
+  </dialogs>
+  <blockLimits>
+    <blockLimit blockType="Forward" limit="6" />
+  </blockLimits>
+  <robot inputLine="Plok" posY="1" posX="3" direction="1" />
+  <robot inputLine="Erty" posY="4" posX="1" direction="0" />
+  <script outputLine="Erty" editMode="0" />
+  <script outputLine="Plok" editMode="0" />
+  <score twoStars="4678" threeStars="5678"/>
+</level>
